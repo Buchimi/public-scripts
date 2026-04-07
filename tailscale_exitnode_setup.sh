@@ -1,5 +1,5 @@
 #!/bin/bash
-
+# Source https://www.softworx.at/en/configuring-tailscale-as-an-exit-node-in-detail/
 set -e
 
 # 1. Variables
